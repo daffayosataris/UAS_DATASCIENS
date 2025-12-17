@@ -1,0 +1,5 @@
+__pycache__/
+*.csv
+*.xlsx
+# Jika data lenses dianggap 'besar' atau rahasia, masukkan data/ disini.
+# Tapi karena lenses <1KB, aman untuk di-commit.
